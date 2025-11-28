@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+    <style>
+        body {
+            margin: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+        }
+       * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+       }
+       header {
+        background-color: lightblue;
+        padding: 3px 0;
+        text-align: center;
+        margin-bottom: 20px;
+       }
+         a {
+          margin: 0 15px;
+          text-decoration: none;
+          color: black;
+          font-weight: bold;
+         }
+            h1 {
+                text-align: center;
+                margin-bottom: 20px;
+            }
+        h3{
+            text-align: center;
+            margin: 20px;
+            padding: 10px;
+            background-color: lightgray;
+            border-radius: 5px;
+        }
+        
+        .text {
+            display: block;
+            font-size: 18px;
+            margin: 20px;
+            text-align: justify;
+            }
+        .img {
+            width: 300px;
+            display: flex;
+            justify-items: right;
+            margin: 0 auto;
+        }
+        #blog {
+            margin: 20px;
+            padding: 0px;
+            background-color: lightgray;
+            border-radius: 5px;
+        }
+        article{
+            display: flex;
+            justify-content: space-between;
+        }
+        #Education {
+            text-align: center;
+            margin: 20px;
+            border: 2px solid rgb(4, 236, 43);
+            border-radius: 5px;
+        }
+        h4 {
+            text-align: center;
+            padding: 10px;
+            border-radius: 5px 5px 0 0;
+        }
+        #Intern {
+            text-align: center;
+            margin: 20px;
+            border: 2px solid rgb(8, 84, 247);
+            border-radius: 5px;
+        }
+        #Working\ Experience {
+            text-align: center;
+            margin: 20px;
+            border: 2px solid rgb(244, 5, 216);
+            border-radius: 5px;
+        }
+        table{
+            width: 100%;
+            margin-top: 20px;
+            border-collapse: collapse;
+        }
+        th, td {
+           border: 1px solid black;
+        }
+        th {
+            background-color: lightblue;
+            padding: 5px;
+        }
+        td{
+            text-align: center;
+        }
+        #contact {
+            margin: 20px;
+            padding: 10px;
+            border: 2px solid black;
+            border-radius: 5px;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        button {
+            display: block;
+            margin: 10px auto;
+            padding: 10px 20px;
+            background-color: lightblue;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+<body>
+    <header>
+        <img src="" alt="">
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+    </header>
+    <main id="home">
+        <h1>Welcome to my Website</h1>
+        <h3>Mr.Cheany</h3>
+        <p class="text">I'm a second year student from <span>PSBU</span> majoring in Computer Science . I started intern at spring education center for 2 months within for marketing and sell in case I need to improve my speaking skill and to communicate with customer.I been working as sell outdoor for 2 months within selling phone accessory that located in front of royal palace.</p>
+        <img class="img" src="img/My img.png" alt="my photo">
+    <div id="blog">
+        <h3>My Blogs</h3>
+    </div>
+    <article>
+    <div id="Education">
+        <h4>Education</h4>
+        <p>I have been studying at PSBU for 2 years, focusing on Computer Science. I have learned various programming languages and software development methodologies.</p>
+    </div>
+    <div id="Intern">
+        <h4>Internship Experience</h4>
+        <p>I completed a 8-month internship at Spring Education Center, where I worked in marketing and sales. This experience helped me improve my communication skills and customer interaction.</p>
+    </div>
+    <div id="Working Experience">
+        <h4>Working Experience</h4>
+        <p>I worked as an outdoor sales representative for 2 months, selling phone accessories in front of the Royal Palace. This role enhanced my sales skills and ability to engage with customers effectively.</p>
+    </div>
+    </article>  
+    <section>
+            <h2>About My Schedule</h2>
+        <div id="about">
+            <table>
+              <tr>
+                <th>Time</th>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+              </tr>
+              <tr>
+                <td>7:00-10:00 AM</td>
+                <td>
+                    <p>Contact</p>
+                </td>
+                <td>
+                    <p>Massage</p>
+                </td>
+                <td>
+                    <p>Call</p>
+                </td>
+                <td>
+                    <p>Video Call</p>
+                </td>
+                <td>
+                    <p>Project</p>
+                </td>
+              </tr>
+              <tr>
+                <td>1:00-5:00 PM</td>
+                <td>
+                    <p>Contact</p>
+                </td>
+                <td>
+                    <p>Massage</p>
+                </td>
+                <td>
+                    <p>Call</p>
+                </td>
+                <td>
+                    <p>Video Call</p>
+                </td>
+                <td>
+                    <p>Project</p>
+                </td>
+              </tr>  
+            </table>
+        </div>  
+    </section>
+    <section>
+        <div id ="contact">
+            <h2>Contact Me</h2>
+            <label>Email:</label>
+            <input title="Your Email" type="email">
+            <br><br>
+            <label>Password:</label>
+            <input title="Your Password" type="password">
+            <br><br>
+            <label>Massage:</label>
+            <input title="Your Fedback" type="Massage">
+        </div>
+        <div>
+            <button type="submit">Submit</button>
+        </div>
+    </section>  
+        
+        
+</body>
+</html>
